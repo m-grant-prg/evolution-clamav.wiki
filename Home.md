@@ -8,3 +8,8 @@ in the foreground and one that utilises the ClamAV daemon.
 
 ## Design
 The scripts use clamscan or clamdscan to scan stdin  depending on whether foreground or daemon processing is desired.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
