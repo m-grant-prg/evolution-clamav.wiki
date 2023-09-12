@@ -12,4 +12,4 @@ The scripts use clamscan or clamdscan to scan stdin  depending on whether foregr
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-[https://techmiscellany.tech.blog/](https://techmiscellany.tech.blog/)
+[https://techmiscellany.hashnode.dev/](https://techmiscellany.hashnode.dev/)
