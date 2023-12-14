@@ -1,7 +1,7 @@
 After package installation Evolution needs to be instructed on how to use these scripts. They are setup as incoming mail filters.
 
-* Determine where the scripts have been installed. This will almost certainly be /usr/bin or /usr/local/bin but can be discovered by typing:-
-	* 'which evolution-clamav.sh'
+* Determine where the scripts have been installed. This can be discovered by typing:-
+	* 'evolution-clamav-scripts-location'
 
 * Open Evolution
 
